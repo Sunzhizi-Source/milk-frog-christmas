@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081f1a">
+  <meta name="description" content="一棵由奶蛙叠成的动态圣诞树。点一只奶蛙，陪它蹦一下。">
+  <title>奶蛙圣诞树</title>
+  <link rel="icon" href="naigai.webp">
+  <link rel="preload" href="naigai-atlas.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="tree.js" defer></script>
+</head>
+<body>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <div class="frame">
+    <header class="top">
+      <div class="brand"><span class="brand-icon"><img src="naigai.webp" alt=""></span>奶蛙圣诞夜</div>
+      <button type="button" class="snow-button" id="snow-button" aria-pressed="true">
+        <span class="snow-icon" aria-hidden="true">❄</span><span>飘雪</span>
+        <span class="switch" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <main class="main">
+      <div class="intro">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> MERRY CHRISTMAS</p>
+        <h1><span>奶蛙</span><span>圣诞树</span></h1>
+      </div>
+      <div class="controls">
+        <p>31 只奶蛙叠在一起过圣诞。<br>点任意一只，看它蹦起来。</p>
+        <button type="button" id="jump-all"><span aria-hidden="true">✦</span> 全体蹦一下</button>
+        <p class="sr-only" id="status" role="status"></p>
+      </div>
+
+      <section class="scene" aria-label="由三十一只奶蛙叠成的圣诞树">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="distant-stars" id="distant-stars" aria-hidden="true"></div>
+        <div class="ground" aria-hidden="true"></div>
+        <div class="tree" id="tree"></div>
+        <div class="effects" id="effects" aria-hidden="true"></div>
+      </section>
+    </main>
+
+    <footer class="bottom">
+      <span aria-hidden="true">✦</span>
+      <span>圣诞快乐，呱！</span>
+      <span aria-hidden="true">✦</span>
+    </footer>
+  </div>
+</body>
+</html>
